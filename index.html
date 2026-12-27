@@ -1,14 +1,245 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Index</title>
+    <meta name="description" content="Niraj Kumar - .NET Developer and Azure DevOps Engineer Portfolio">
+    <title>Niraj Kumar | .NET & Azure DevOps</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <h1>This is version 5</h1>
-</body>
 
+<header class="header">
+    <a href="#home" class="logo">Niraj<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+    </button>
+
+    <nav class="navbar" id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="themeBtn" class="theme-btn" aria-label="Toggle theme">☀️</button>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="intro">HELLO, I'M</p>
+        <h1>Niraj Kumar</h1>
+        <h2>.NET Developer <span>&</span> Azure DevOps Learner</h2>
+
+        <p class="hero-description">
+            Application Support professional transitioning into
+            Cloud and DevOps engineering, with hands-on experience
+            in .NET MVC, Linux, Git, GitHub and Microsoft Azure.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary">View My Work</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/nirajkumar575"
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+    </div>
+
+    <div class="profile-container">
+        <div class="profile-circle">
+            <img src="assets/profile.png" alt="Niraj Kumar"
+                 id="profileImage">
+            <span id="profileFallback">NK</span>
+        </div>
+        <div class="profile-label">.NET | CLOUD | DEVOPS</div>
+    </div>
+</section>
+
+<section class="about section" id="about">
+    <p class="section-label">GET TO KNOW ME</p>
+    <h2>About <span>Me</span></h2>
+
+    <p class="about-text">
+        I am an IT professional with approximately 2.8 years of
+        Application Support experience and 1 year of .NET MVC
+        development experience.
+
+        I have worked with application troubleshooting, production
+        support and software development. Currently, I am expanding
+        my technical knowledge in Linux, Git, GitHub, Azure Cloud
+        and DevOps practices.
+    </p>
+
+    <div class="stats">
+        <div class="stat-card">
+            <h3>2.8+</h3>
+            <p>Years Application Support</p>
+        </div>
+        <div class="stat-card">
+            <h3>1+</h3>
+            <p>Year .NET Development</p>
+        </div>
+        <div class="stat-card">
+            <h3>Azure</h3>
+            <p>Cloud Learning</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="skills">
+    <p class="section-label">WHAT I WORK WITH</p>
+    <h2>Technical <span>Skills</span></h2>
+
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>Backend Development</h3>
+            <p>C#</p>
+            <p>ASP.NET MVC</p>
+            <p>.NET</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Database</h3>
+            <p>SQL Server</p>
+            <p>SQL Queries</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Cloud & DevOps</h3>
+            <p>Microsoft Azure</p>
+            <p>Azure CLI</p>
+            <p>Azure Storage</p>
+            <p>Azure App Service</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Tools & Systems</h3>
+            <p>Linux / Ubuntu</p>
+            <p>Git & GitHub</p>
+            <p>Windows</p>
+            <p>Bash Scripting</p>
+        </div>
+    </div>
+</section>
+
+<section class="section experience" id="experience">
+    <p class="section-label">MY JOURNEY</p>
+    <h2>Work <span>Experience</span></h2>
+
+    <div class="timeline">
+        <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <h3>Application Support Engineer</h3>
+            <p class="company">HCL Technologies</p>
+            <p>
+                Application support, troubleshooting,
+                issue analysis and production support
+                for enterprise applications.
+            </p>
+            <span class="duration">Apr 2022 – Dec 2024</span>
+        </div>
+
+        <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <h3>.NET MVC Developer</h3>
+            <p class="company">Development Experience</p>
+            <p>
+                Worked with .NET MVC application development,
+                C#, SQL Server and web technologies.
+            </p>
+            <span class="duration">1 Year Experience</span>
+        </div>
+    </div>
+    <p class="note">Please verify employer names and dates before publishing.</p>
+</section>
+
+<section class="section" id="projects">
+    <p class="section-label">MY PRACTICAL WORK</p>
+    <h2>Featured <span>Projects</span></h2>
+
+    <div class="projects-grid">
+        <article class="project-card">
+            <div class="project-icon">💻</div>
+            <h3>WebBizManager</h3>
+            <p>
+                A business management application built with
+                .NET, Angular and SQL Server, with an
+                Azure-first architecture.
+            </p>
+            <div class="tags">
+                <span>.NET</span><span>Angular</span>
+                <span>SQL Server</span><span>Azure</span>
+            </div>
+            <a href="https://github.com/nirajkumar575/WebBizManager"
+               target="_blank" rel="noopener noreferrer">View Project ↗</a>
+        </article>
+
+        <article class="project-card">
+            <div class="project-icon">🐧</div>
+            <h3>Linux User Management</h3>
+            <p>
+                A Bash scripting project for Linux user and
+                group management, permissions and automation.
+            </p>
+            <div class="tags">
+                <span>Linux</span><span>Bash</span><span>Ubuntu</span>
+            </div>
+            <a href="https://github.com/nirajkumar575/linux-devops-practice"
+               target="_blank" rel="noopener noreferrer">View Project ↗</a>
+        </article>
+
+        <article class="project-card">
+            <div class="project-icon">☁️</div>
+            <h3>Azure Static Website</h3>
+            <p>
+                A practical cloud hosting exercise using
+                Azure Storage Static Website hosting.
+            </p>
+            <div class="tags">
+                <span>Azure</span><span>HTML</span><span>Cloud</span>
+            </div>
+            <a href="#contact">Ask About Project ↗</a>
+        </article>
+    </div>
+</section>
+
+<section class="contact section" id="contact">
+    <p class="section-label">LET'S CONNECT</p>
+    <h2>Contact <span>Me</span></h2>
+
+    <p>
+        I am interested in .NET Development, Application Support,
+        Azure Cloud and DevOps opportunities.
+    </p>
+
+    <a class="btn primary"
+       href="mailto:your-email@example.com">
+       Send Me an Email
+    </a>
+
+    <p class="github-link">
+        GitHub:
+        <a href="https://github.com/nirajkumar575"
+           target="_blank" rel="noopener noreferrer">
+            github.com/nirajkumar575
+        </a>
+    </p>
+</section>
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Niraj Kumar. All Rights Reserved.</p>
+    <p>Built with HTML, CSS & JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
 </html>
